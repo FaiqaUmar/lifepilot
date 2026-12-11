@@ -1,0 +1,353 @@
+sentence,type,template
+database quiz tomorrow,quiz,quiz0
+database quiz next Friday,quiz,quiz0
+AI quiz next Friday,quiz,quiz0
+DAA quiz today,quiz,quiz0
+web development quiz next Friday,quiz,quiz0
+web development quiz on Monday,quiz,quiz0
+database quiz on Monday,quiz,quiz0
+management quiz on Monday,quiz,quiz0
+web development quiz tomorrow,quiz,quiz0
+management quiz today,quiz,quiz0
+physics quiz on Monday,quiz,quiz0
+DAA quiz on Monday,quiz,quiz0
+short test of web development next Friday,quiz,quiz1
+short test of OS next Friday,quiz,quiz1
+short test of management tomorrow,quiz,quiz1
+short test of english today,quiz,quiz1
+short test of OS tomorrow,quiz,quiz1
+short test of physics in 3 days,quiz,quiz1
+short test of DAA today,quiz,quiz1
+short test of web development today,quiz,quiz1
+short test of physics next Friday,quiz,quiz1
+short test of OS in 3 days,quiz,quiz1
+short test of management on Monday,quiz,quiz1
+short test of english on Monday,quiz,quiz1
+prepare for english quiz today,quiz,quiz2
+prepare for AI quiz today,quiz,quiz2
+prepare for english quiz on Monday,quiz,quiz2
+prepare for management quiz in 3 days,quiz,quiz2
+prepare for web development quiz tomorrow,quiz,quiz2
+prepare for web development quiz,quiz,quiz2
+prepare for OS quiz tomorrow,quiz,quiz2
+prepare for management quiz today,quiz,quiz2
+prepare for database quiz in 3 days,quiz,quiz2
+prepare for management quiz next Friday,quiz,quiz2
+prepare for DAA quiz on Monday,quiz,quiz2
+prepare for english quiz tomorrow,quiz,quiz2
+web development MCQs test tomorrow,quiz,quiz3
+database MCQs test today,quiz,quiz3
+web development MCQs test in 3 days,quiz,quiz3
+DAA MCQs test today,quiz,quiz3
+AI MCQs test in 3 days,quiz,quiz3
+web development MCQs test,quiz,quiz3
+AI MCQs test tomorrow,quiz,quiz3
+AI MCQs test,quiz,quiz3
+database MCQs test on Monday,quiz,quiz3
+physics MCQs test,quiz,quiz3
+web development MCQs test on Monday,quiz,quiz3
+management MCQs test in 3 days,quiz,quiz3
+revise 2 chapters for DAA quiz in 3 days,quiz,quiz4
+revise 2 chapters for english quiz today,quiz,quiz4
+revise 2 chapters for management quiz next Friday,quiz,quiz4
+revise 2 chapters for AI quiz today,quiz,quiz4
+revise 2 chapters for DAA quiz tomorrow,quiz,quiz4
+revise 2 chapters for physics quiz tomorrow,quiz,quiz4
+revise 2 chapters for DAA quiz next Friday,quiz,quiz4
+revise 2 chapters for english quiz,quiz,quiz4
+revise 2 chapters for OS quiz in 3 days,quiz,quiz4
+revise 2 chapters for web development quiz today,quiz,quiz4
+revise 2 chapters for database quiz today,quiz,quiz4
+revise 2 chapters for AI quiz,quiz,quiz4
+surprise quiz in AI,quiz,quiz5
+surprise quiz in management next Friday,quiz,quiz5
+surprise quiz in web development next Friday,quiz,quiz5
+surprise quiz in web development on Monday,quiz,quiz5
+surprise quiz in OS tomorrow,quiz,quiz5
+surprise quiz in management on Monday,quiz,quiz5
+surprise quiz in web development,quiz,quiz5
+surprise quiz in management tomorrow,quiz,quiz5
+surprise quiz in OS on Monday,quiz,quiz5
+surprise quiz in physics,quiz,quiz5
+surprise quiz in management in 3 days,quiz,quiz5
+surprise quiz in web development today,quiz,quiz5
+DAA assignment due on Monday,assignment,assignment0
+physics assignment due next Friday,assignment,assignment0
+web development assignment due,assignment,assignment0
+physics assignment due on Monday,assignment,assignment0
+management assignment due tomorrow,assignment,assignment0
+database assignment due today,assignment,assignment0
+AI assignment due,assignment,assignment0
+english assignment due today,assignment,assignment0
+database assignment due tomorrow,assignment,assignment0
+management assignment due next Friday,assignment,assignment0
+physics assignment due tomorrow,assignment,assignment0
+DAA assignment due in 3 days,assignment,assignment0
+submit management homework tomorrow,assignment,assignment1
+submit OS homework,assignment,assignment1
+submit DAA homework tomorrow,assignment,assignment1
+submit english homework today,assignment,assignment1
+submit AI homework next Friday,assignment,assignment1
+submit physics homework in 3 days,assignment,assignment1
+submit DAA homework today,assignment,assignment1
+submit web development homework tomorrow,assignment,assignment1
+submit AI homework today,assignment,assignment1
+submit AI homework,assignment,assignment1
+submit OS homework next Friday,assignment,assignment1
+submit OS homework in 3 days,assignment,assignment1
+solve AI question sheet next Friday,assignment,assignment2
+solve AI question sheet,assignment,assignment2
+solve english question sheet next Friday,assignment,assignment2
+solve web development question sheet today,assignment,assignment2
+solve english question sheet on Monday,assignment,assignment2
+solve database question sheet on Monday,assignment,assignment2
+solve web development question sheet in 3 days,assignment,assignment2
+solve DAA question sheet,assignment,assignment2
+solve physics question sheet,assignment,assignment2
+solve DAA question sheet in 3 days,assignment,assignment2
+solve DAA question sheet on Monday,assignment,assignment2
+solve database question sheet next Friday,assignment,assignment2
+finish physics lab report on Monday,assignment,assignment3
+finish DAA lab report,assignment,assignment3
+finish database lab report today,assignment,assignment3
+finish web development lab report on Monday,assignment,assignment3
+finish english lab report tomorrow,assignment,assignment3
+finish physics lab report,assignment,assignment3
+finish management lab report today,assignment,assignment3
+finish AI lab report,assignment,assignment3
+finish management lab report next Friday,assignment,assignment3
+finish OS lab report on Monday,assignment,assignment3
+finish english lab report next Friday,assignment,assignment3
+finish management lab report in 3 days,assignment,assignment3
+write DAA case study answers tomorrow,assignment,assignment4
+write DAA case study answers in 3 days,assignment,assignment4
+write AI case study answers on Monday,assignment,assignment4
+write DAA case study answers,assignment,assignment4
+write OS case study answers on Monday,assignment,assignment4
+write DAA case study answers next Friday,assignment,assignment4
+write management case study answers,assignment,assignment4
+write OS case study answers today,assignment,assignment4
+write management case study answers in 3 days,assignment,assignment4
+write database case study answers in 3 days,assignment,assignment4
+write AI case study answers in 3 days,assignment,assignment4
+write OS case study answers tomorrow,assignment,assignment4
+upload OS lab task in 3 days,assignment,assignment5
+upload english lab task next Friday,assignment,assignment5
+upload DAA lab task next Friday,assignment,assignment5
+upload AI lab task next Friday,assignment,assignment5
+upload physics lab task tomorrow,assignment,assignment5
+upload physics lab task today,assignment,assignment5
+upload web development lab task today,assignment,assignment5
+upload physics lab task next Friday,assignment,assignment5
+upload AI lab task today,assignment,assignment5
+upload AI lab task on Monday,assignment,assignment5
+upload OS lab task on Monday,assignment,assignment5
+upload DAA lab task tomorrow,assignment,assignment5
+physics final exam next Friday,exam,exam0
+physics final exam tomorrow,exam,exam0
+OS final exam on Monday,exam,exam0
+database final exam on Monday,exam,exam0
+AI final exam,exam,exam0
+management final exam,exam,exam0
+english final exam in 3 days,exam,exam0
+AI final exam next Friday,exam,exam0
+english final exam,exam,exam0
+AI final exam on Monday,exam,exam0
+DAA final exam tomorrow,exam,exam0
+OS final exam,exam,exam0
+english midterm in 3 days,exam,exam1
+OS midterm on Monday,exam,exam1
+web development midterm tomorrow,exam,exam1
+DAA midterm on Monday,exam,exam1
+AI midterm in 3 days,exam,exam1
+AI midterm on Monday,exam,exam1
+web development midterm today,exam,exam1
+database midterm in 3 days,exam,exam1
+physics midterm in 3 days,exam,exam1
+OS midterm tomorrow,exam,exam1
+DAA midterm today,exam,exam1
+AI midterm today,exam,exam1
+study for DAA paper next Friday,exam,exam2
+study for AI paper today,exam,exam2
+study for physics paper,exam,exam2
+study for management paper on Monday,exam,exam2
+study for management paper today,exam,exam2
+study for database paper in 3 days,exam,exam2
+study for OS paper,exam,exam2
+study for AI paper in 3 days,exam,exam2
+study for web development paper next Friday,exam,exam2
+study for database paper,exam,exam2
+study for AI paper next Friday,exam,exam2
+study for OS paper tomorrow,exam,exam2
+english finals preparation next Friday,exam,exam3
+database finals preparation on Monday,exam,exam3
+DAA finals preparation tomorrow,exam,exam3
+DAA finals preparation today,exam,exam3
+management finals preparation today,exam,exam3
+web development finals preparation tomorrow,exam,exam3
+physics finals preparation tomorrow,exam,exam3
+OS finals preparation today,exam,exam3
+DAA finals preparation on Monday,exam,exam3
+AI finals preparation in 3 days,exam,exam3
+physics finals preparation today,exam,exam3
+physics finals preparation on Monday,exam,exam3
+mid term of management in 3 days,exam,exam4
+mid term of web development in 3 days,exam,exam4
+mid term of DAA today,exam,exam4
+mid term of OS on Monday,exam,exam4
+mid term of physics next Friday,exam,exam4
+mid term of database today,exam,exam4
+mid term of OS,exam,exam4
+mid term of AI tomorrow,exam,exam4
+mid term of web development tomorrow,exam,exam4
+mid term of database next Friday,exam,exam4
+mid term of physics tomorrow,exam,exam4
+mid term of web development next Friday,exam,exam4
+revise full course for management exam on Monday,exam,exam5
+revise full course for physics exam,exam,exam5
+revise full course for management exam today,exam,exam5
+revise full course for database exam tomorrow,exam,exam5
+revise full course for english exam tomorrow,exam,exam5
+revise full course for DAA exam today,exam,exam5
+revise full course for OS exam in 3 days,exam,exam5
+revise full course for web development exam,exam,exam5
+revise full course for AI exam tomorrow,exam,exam5
+revise full course for database exam,exam,exam5
+revise full course for AI exam,exam,exam5
+revise full course for management exam in 3 days,exam,exam5
+english presentation,presentation,presentation0
+AI presentation next Friday,presentation,presentation0
+web development presentation today,presentation,presentation0
+DAA presentation,presentation,presentation0
+OS presentation next Friday,presentation,presentation0
+DAA presentation in 3 days,presentation,presentation0
+web development presentation tomorrow,presentation,presentation0
+management presentation today,presentation,presentation0
+physics presentation in 3 days,presentation,presentation0
+management presentation tomorrow,presentation,presentation0
+physics presentation today,presentation,presentation0
+english presentation on Monday,presentation,presentation0
+make slides for english in 3 days,presentation,presentation1
+make slides for management on Monday,presentation,presentation1
+make slides for database tomorrow,presentation,presentation1
+make slides for database next Friday,presentation,presentation1
+make slides for physics,presentation,presentation1
+make slides for AI,presentation,presentation1
+make slides for AI tomorrow,presentation,presentation1
+make slides for physics next Friday,presentation,presentation1
+make slides for DAA tomorrow,presentation,presentation1
+make slides for management in 3 days,presentation,presentation1
+make slides for OS today,presentation,presentation1
+make slides for DAA in 3 days,presentation,presentation1
+rehearse DAA talk next Friday,presentation,presentation2
+rehearse physics talk today,presentation,presentation2
+rehearse database talk today,presentation,presentation2
+rehearse database talk tomorrow,presentation,presentation2
+rehearse english talk on Monday,presentation,presentation2
+rehearse physics talk tomorrow,presentation,presentation2
+rehearse database talk next Friday,presentation,presentation2
+rehearse AI talk next Friday,presentation,presentation2
+rehearse database talk on Monday,presentation,presentation2
+rehearse english talk tomorrow,presentation,presentation2
+rehearse physics talk,presentation,presentation2
+rehearse english talk today,presentation,presentation2
+present OS project to class today,presentation,presentation3
+present database project to class today,presentation,presentation3
+present AI project to class today,presentation,presentation3
+present DAA project to class today,presentation,presentation3
+present english project to class,presentation,presentation3
+present english project to class today,presentation,presentation3
+present web development project to class in 3 days,presentation,presentation3
+present web development project to class on Monday,presentation,presentation3
+present web development project to class,presentation,presentation3
+present physics project to class next Friday,presentation,presentation3
+present AI project to class tomorrow,presentation,presentation3
+present AI project to class next Friday,presentation,presentation3
+prepare ppt for web development on Monday,presentation,presentation4
+prepare ppt for management next Friday,presentation,presentation4
+prepare ppt for management on Monday,presentation,presentation4
+prepare ppt for database,presentation,presentation4
+prepare ppt for AI in 3 days,presentation,presentation4
+prepare ppt for database next Friday,presentation,presentation4
+prepare ppt for DAA tomorrow,presentation,presentation4
+prepare ppt for web development,presentation,presentation4
+prepare ppt for AI,presentation,presentation4
+prepare ppt for OS next Friday,presentation,presentation4
+prepare ppt for AI tomorrow,presentation,presentation4
+prepare ppt for database on Monday,presentation,presentation4
+english viva and demo slides on Monday,presentation,presentation5
+database viva and demo slides next Friday,presentation,presentation5
+management viva and demo slides next Friday,presentation,presentation5
+AI viva and demo slides tomorrow,presentation,presentation5
+DAA viva and demo slides on Monday,presentation,presentation5
+english viva and demo slides next Friday,presentation,presentation5
+english viva and demo slides tomorrow,presentation,presentation5
+web development viva and demo slides in 3 days,presentation,presentation5
+physics viva and demo slides in 3 days,presentation,presentation5
+OS viva and demo slides tomorrow,presentation,presentation5
+DAA viva and demo slides tomorrow,presentation,presentation5
+OS viva and demo slides on Monday,presentation,presentation5
+buy notebook for physics next Friday,other,other0
+buy notebook for physics,other,other0
+buy notebook for DAA tomorrow,other,other0
+buy notebook for management on Monday,other,other0
+buy notebook for DAA,other,other0
+buy notebook for OS,other,other0
+buy notebook for OS tomorrow,other,other0
+buy notebook for web development tomorrow,other,other0
+buy notebook for database on Monday,other,other0
+buy notebook for AI,other,other0
+buy notebook for AI on Monday,other,other0
+buy notebook for english on Monday,other,other0
+email database teacher today,other,other1
+email OS teacher on Monday,other,other1
+email DAA teacher today,other,other1
+email OS teacher next Friday,other,other1
+email physics teacher,other,other1
+email web development teacher in 3 days,other,other1
+email english teacher on Monday,other,other1
+email management teacher today,other,other1
+email english teacher today,other,other1
+email OS teacher in 3 days,other,other1
+email DAA teacher,other,other1
+email AI teacher on Monday,other,other1
+print AI notes next Friday,other,other2
+print english notes,other,other2
+print DAA notes on Monday,other,other2
+print english notes on Monday,other,other2
+print DAA notes today,other,other2
+print web development notes,other,other2
+print management notes next Friday,other,other2
+print management notes,other,other2
+print physics notes tomorrow,other,other2
+print english notes today,other,other2
+print web development notes on Monday,other,other2
+print database notes,other,other2
+join physics society meeting today,other,other3
+join database society meeting in 3 days,other,other3
+join management society meeting,other,other3
+join web development society meeting today,other,other3
+join OS society meeting,other,other3
+join DAA society meeting on Monday,other,other3
+join database society meeting tomorrow,other,other3
+join physics society meeting on Monday,other,other3
+join management society meeting tomorrow,other,other3
+join AI society meeting tomorrow,other,other3
+join OS society meeting next Friday,other,other3
+join OS society meeting in 3 days,other,other3
+pay semester fee,other,other4
+pay semester fee in 3 days,other,other4
+pay semester fee today,other,other4
+pay semester fee next Friday,other,other4
+return physics library book on Monday,other,other5
+return management library book tomorrow,other,other5
+return management library book,other,other5
+return database library book on Monday,other,other5
+return web development library book,other,other5
+return OS library book next Friday,other,other5
+return english library book today,other,other5
+return OS library book on Monday,other,other5
+return web development library book tomorrow,other,other5
+return DAA library book in 3 days,other,other5
+return AI library book in 3 days,other,other5
+return management library book on Monday,other,other5

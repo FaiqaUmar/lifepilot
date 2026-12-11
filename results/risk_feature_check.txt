@@ -1,0 +1,7 @@
+Late share in test data: 0.170 (a model with no skill scores about this average precision)
+Decision Tree trained on ONE feature only (average precision on test students):
+  n_prior: 0.202
+  late_rate: 0.292
+  mean_early: 0.331
+  weight: 0.203
+Feature importance in the full tree: {'n_prior': np.float64(0.053), 'late_rate': np.float64(0.651), 'mean_early': np.float64(0.204), 'weight': np.float64(0.092)}

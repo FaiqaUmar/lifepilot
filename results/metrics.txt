@@ -1,0 +1,29 @@
+Rows used: 498
+
+EFFORT (chosen by CV: ANN)
+            model  cv_log_mae  test_mae_hours  test_rmse_hours
+Linear Regression       0.507           1.488            3.238
+              KNN       0.337           1.073            1.913
+              ANN       0.318           1.050            1.901
+Baseline (median)         NaN           1.212            2.309
+
+PRIORITY (chosen by CV: ANN)
+                 model  cv_f1  test_accuracy  test_macro_f1
+         Decision Tree  0.502           0.55          0.538
+                   ANN  0.531           0.56          0.554
+Baseline (most common)    NaN           0.36          0.176
+
+              precision    recall  f1-score   support
+
+         Low       0.68      0.72      0.70        36
+      Medium       0.45      0.47      0.46        36
+        High       0.54      0.46      0.50        28
+
+    accuracy                           0.56       100
+   macro avg       0.56      0.55      0.55       100
+weighted avg       0.56      0.56      0.56       100
+
+Confusion matrix (rows true, columns predicted: ['Low', 'Medium', 'High'])
+[[26  9  1]
+ [ 9 17 10]
+ [ 3 12 13]]

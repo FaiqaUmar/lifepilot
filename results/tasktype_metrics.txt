@@ -1,0 +1,21 @@
+Synthetic training sentences: 352
+Chosen by cross-validation: Logistic Regression
+Logistic Regression: held-out-template macro F1 0.412
+KNN: held-out-template macro F1 0.321
+No real test sentences yet.
+
+Logistic Regression on 30 AI-WRITTEN test sentences (not real student data): accuracy 0.833, macro F1 0.837
+['quiz', 'assignment', 'exam', 'presentation', 'other']
+[[5 0 0 0 1]
+ [0 4 0 2 0]
+ [0 0 6 0 0]
+ [0 0 0 6 0]
+ [0 0 0 2 4]]
+
+KNN on 30 AI-WRITTEN test sentences (not real student data): accuracy 0.800, macro F1 0.804
+['quiz', 'assignment', 'exam', 'presentation', 'other']
+[[5 0 0 1 0]
+ [1 5 0 0 0]
+ [0 0 4 1 1]
+ [0 0 0 6 0]
+ [0 0 0 2 4]]

@@ -1,0 +1,18 @@
+Train rows 77484, test rows 19604, late share in test 0.170
+Chosen by cross-validation: Decision Tree
+
+                model  accuracy  precision  recall    f1  avg_precision  cv_avg_precision  threshold
+  Logistic Regression     0.723      0.318   0.548 0.403          0.358             0.341      0.154
+        Decision Tree     0.759      0.356   0.507 0.418          0.373             0.359      0.211
+                  ANN     0.762      0.353   0.472 0.404          0.369             0.357      0.193
+Baseline (never late)     0.830      0.000   0.000 0.000          0.170               NaN        NaN
+
+Confusion matrix of Decision Tree (rows true: on time, late)
+[[13194  3068]
+ [ 1647  1695]]
+
+Feature experiment with Decision Tree
+                            model  accuracy  precision  recall    f1  avg_precision
+                     app features     0.759      0.356   0.507 0.418          0.373
+                + course features     0.767      0.366   0.501 0.423          0.372
++ course and demographic features     0.763      0.361   0.510 0.423          0.373
